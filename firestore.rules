@@ -1,0 +1,167 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // ---------------------------------------------------------
+    // Hardened Global Primitives
+    // ---------------------------------------------------------
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isAdmin() {
+      return isVerifiedUser() && (
+        request.auth.token.email == 'chandajha020991@gmail.com' ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidOrderItem(item) {
+      return item is map
+        && item.keys().hasAll(['productId', 'name', 'deityLabel', 'size', 'quantity', 'price', 'mrp'])
+        && item.keys().hasOnly(['productId', 'name', 'deityLabel', 'size', 'quantity', 'price', 'mrp'])
+        && item.productId is string && item.productId.size() >= 1 && item.productId.size() <= 64 && item.productId.matches('^[a-zA-Z0-9_\\-]+$')
+        && item.name is string && item.name.size() >= 1 && item.name.size() <= 100
+        && item.deityLabel is string && item.deityLabel.size() >= 1 && item.deityLabel.size() <= 40
+        && item.size is string && item.size.size() >= 1 && item.size.size() <= 16
+        && item.quantity is int && item.quantity >= 1 && item.quantity <= 10
+        && item.price is number && item.price >= 1 && item.price <= 100000
+        && item.mrp is number && item.mrp >= item.price && item.mrp <= 200000;
+    }
+
+    function isValidOrder(data) {
+      return data is map
+        && data.keys().hasAll([
+          'orderNumber', 'customerUid', 'status', 'paymentMethod', 'items',
+          'itemCount', 'subtotal', 'shippingFee', 'total',
+          'shippingFullName', 'shippingPhone', 'shippingEmail',
+          'shippingAddress', 'shippingCity', 'shippingPinCode',
+          'trackingNote', 'createdAt', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'orderNumber', 'customerUid', 'status', 'paymentMethod', 'items',
+          'itemCount', 'subtotal', 'shippingFee', 'total',
+          'shippingFullName', 'shippingPhone', 'shippingEmail',
+          'shippingAddress', 'shippingCity', 'shippingPinCode',
+          'trackingNote', 'createdAt', 'updatedAt'
+        ])
+        && data.orderNumber is string && data.orderNumber.size() >= 4 && data.orderNumber.size() <= 24 && data.orderNumber.matches('^SS-[0-9]{4,8}$')
+        && data.customerUid is string && data.customerUid.size() >= 1 && data.customerUid.size() <= 128 && data.customerUid.matches('^[a-zA-Z0-9_\\-]+$')
+        && data.status is string && data.status in ['confirmed', 'packed', 'shipped', 'delivered', 'cancelled']
+        && data.paymentMethod is string && data.paymentMethod in ['upi', 'rupay', 'cod']
+        && data.items is list && data.items.size() >= 1 && data.items.size() <= 20 && isValidOrderItem(data.items[0])
+        && data.itemCount is int && data.itemCount >= 1 && data.itemCount <= 200
+        && data.subtotal is number && data.subtotal >= 1 && data.subtotal <= 500000
+        && data.shippingFee is number && data.shippingFee >= 0 && data.shippingFee <= 500
+        && data.total is number && data.total >= 1 && data.total <= 500500 && data.total == data.subtotal + data.shippingFee
+        && data.shippingFullName is string && data.shippingFullName.size() >= 1 && data.shippingFullName.size() <= 100
+        && data.shippingPhone is string && data.shippingPhone.size() == 10 && data.shippingPhone.matches('^[0-9]{10}$')
+        && data.shippingEmail is string && data.shippingEmail.size() >= 3 && data.shippingEmail.size() <= 160 && data.shippingEmail.matches('^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$')
+        && data.shippingAddress is string && data.shippingAddress.size() >= 8 && data.shippingAddress.size() <= 300
+        && data.shippingCity is string && data.shippingCity.size() >= 1 && data.shippingCity.size() <= 80
+        && data.shippingPinCode is string && data.shippingPinCode.size() == 6 && data.shippingPinCode.matches('^[0-9]{6}$')
+        && data.trackingNote is string && data.trackingNote.size() <= 200
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    function orderImmutableFieldsUnchanged() {
+      return incoming().orderNumber == existing().orderNumber
+        && incoming().customerUid == existing().customerUid
+        && incoming().paymentMethod == existing().paymentMethod
+        && incoming().items == existing().items
+        && incoming().itemCount == existing().itemCount
+        && incoming().subtotal == existing().subtotal
+        && incoming().shippingFee == existing().shippingFee
+        && incoming().total == existing().total
+        && incoming().shippingFullName == existing().shippingFullName
+        && incoming().shippingPhone == existing().shippingPhone
+        && incoming().shippingEmail == existing().shippingEmail
+        && incoming().shippingAddress == existing().shippingAddress
+        && incoming().shippingCity == existing().shippingCity
+        && incoming().shippingPinCode == existing().shippingPinCode
+        && incoming().createdAt == existing().createdAt;
+    }
+
+    // ---------------------------------------------------------
+    // /orders/{orderId}
+    // Strict owner/admin PII isolation & action-based updates
+    // ---------------------------------------------------------
+    match /orders/{orderId} {
+      allow get: if isValidId(orderId) && isSignedIn() && (
+        isAdmin() || existing().customerUid == request.auth.uid
+      );
+
+      allow list: if isSignedIn() && (
+        isAdmin() || existing().customerUid == request.auth.uid
+      );
+
+      allow create: if isVerifiedUser()
+        && isValidId(orderId)
+        && isValidOrder(incoming())
+        && incoming().customerUid == request.auth.uid
+        && incoming().shippingEmail == request.auth.token.email
+        && incoming().status == 'confirmed'
+        && incoming().trackingNote == ''
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time
+        && ((incoming().subtotal >= 999 && incoming().shippingFee == 0) || (incoming().subtotal < 999 && incoming().shippingFee == 49));
+
+      allow update: if isVerifiedUser()
+        && isValidId(orderId)
+        && isValidOrder(incoming())
+        && orderImmutableFieldsUnchanged()
+        && incoming().updatedAt == request.time
+        && (
+          // Tier 1: Store Admin can update order status and trackingNote
+          (
+            isAdmin()
+            && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'trackingNote', 'updatedAt'])
+          )
+          ||
+          // Tier 2: Order owner can only cancel an unshipped confirmed order
+          (
+            existing().customerUid == request.auth.uid
+            && existing().status == 'confirmed'
+            && incoming().status == 'cancelled'
+            && incoming().diff(existing()).affectedKeys().hasOnly(['status', 'updatedAt'])
+          )
+        );
+
+      allow delete: if isValidId(orderId) && isAdmin();
+    }
+
+    // ---------------------------------------------------------
+    // /admins/{adminUid}
+    // Read-only for self/admins; never writable from client SDK
+    // ---------------------------------------------------------
+    match /admins/{adminUid} {
+      allow get: if isValidId(adminUid) && isSignedIn() && (
+        request.auth.uid == adminUid || isAdmin()
+      );
+      allow list: if false;
+      allow create, update, delete: if false;
+    }
+  }
+}

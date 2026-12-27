@@ -1,0 +1,734 @@
+<!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sanatan Sutra — Sacred Minimalism</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="d377d297c82d2253===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#A33900',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#CC4900',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#735C00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FED65B',
+        'light-on-secondary-container': '#4D3D00',
+        'light-tertiary': '#005DA8',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#0076D2',
+        'light-on-tertiary-container': '#FDFCFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1A1B23',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#E1E1E8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F8FA',
+        'light-surface-container': '#F1F1F4',
+        'light-surface-container-high': '#E9E9EE',
+        'light-surface-container-highest': '#E1E1E8',
+        'light-on-surface': '#1A1B23',
+        'light-surface-variant': '#E9E9EE',
+        'light-on-surface-variant': '#46464F',
+        'light-outline': '#71717A',
+        'light-outline-variant': '#D4D4D8',
+        'light-inverse-surface': '#1A1B23',
+        'light-inverse-on-surface': '#F8F8FA',
+        'light-inverse-primary': '#FFB599',
+        'dark-primary': '#FFB599',
+        'dark-on-primary': '#5A1C00',
+        'dark-primary-container': '#F66018',
+        'dark-on-primary-container': '#2A2A2A',
+        'dark-secondary': '#E9C349',
+        'dark-on-secondary': '#3C2F00',
+        'dark-secondary-container': '#AF8D11',
+        'dark-on-secondary-container': '#281E00',
+        'dark-tertiary': '#A4C9FF',
+        'dark-on-tertiary': '#00315D',
+        'dark-tertiary-container': '#2192FD',
+        'dark-on-tertiary-container': '#002141',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A1B23',
+        'dark-on-background': '#F1EFFA',
+        'dark-surface': '#1A1B23',
+        'dark-surface-dim': '#12131A',
+        'dark-surface-bright': '#383841',
+        'dark-surface-container-lowest': '#12131A',
+        'dark-surface-container-low': '#1E1F27',
+        'dark-surface-container': '#292931',
+        'dark-surface-container-high': '#34343C',
+        'dark-surface-container-highest': '#3F3F48',
+        'dark-on-surface': '#F1EFFA',
+        'dark-surface-variant': '#3F3F48',
+        'dark-on-surface-variant': '#C7C5D0',
+        'dark-outline': '#90909A',
+        'dark-outline-variant': '#46464F',
+        'dark-inverse-surface': '#FFFFFF',
+        'dark-inverse-on-surface': '#1A1B23',
+        'dark-inverse-primary': '#A33900',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Syne"', 'sans-serif'],
+        'headline': ['"Syne"', 'sans-serif'],
+        'title': ['"Montserrat"', 'sans-serif'],
+        'body': ['"Montserrat"', 'sans-serif'],
+        'label': ['"Spline Sans Mono"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.03em', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.02em', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '40px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '31px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0em', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.01em', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0.01em', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.02em', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.06em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.08em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-md mx-auto bg-dark-surface text-dark-on-surface flex flex-col pb-24">
+
+    <!-- Minimalist Brand Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface-container-low border-b border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCB_F5LgIzvUSEAo6jGwvqtooV91vV3VgNWRwQT-1SFZ0czlajtBaeeJwih6mRFiuK4EHOW8pGJ8rigi9xv5ct17tPavl24MgaSlYbyfkZReYW8S4wrobTiF2szctH44ylCf7QBtI_gxiRYzDD_3GxjtfZW2IiWB8xTc18GtkNnJnchSow1bE0NaIeiufmbleJJVJxKg2VAY4YYrZK4U65EJ0AVhAKSkrqn2ajqha8WCV7OUyl7MHYoXb8" alt="Sanatan Sutra emblem" class="w-9 h-9 rounded-full object-cover border border-dark-outline-variant" data-stitch-original-src="c64066f4b828d5ac===../../uploads/file_0000000001a08211bc534b37a974af2a-bb4101.png">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-dark-on-surface leading-none" data-design-text-token="title-md">SANATAN SUTRA</span>
+          <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">SACRED GEOMETRY</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Browse deities" onclick="document.getElementById(&#39;pantheon-section&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">auto_awesome</span>
+        </button>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Shopping bag" onclick="document.getElementById(&#39;bag-footer&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+          <span id="bag-count-badge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm flex items-center justify-center tabular-nums">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Pan-India Pricing & Security Trust Strip -->
+    <div class="bg-dark-surface-container border-b border-dark-outline-variant px-page-margin py-gutter-xs flex items-center justify-between gap-gutter-xs">
+      <span class="font-label text-label-sm text-dark-primary inline-flex items-center gap-gutter-xs">
+        <span class="material-symbols-outlined text-label-md" aria-hidden="true">verified_user</span>
+        <span>SSL SECURED • INCL. GST</span>
+      </span>
+      <span class="font-label text-label-sm text-dark-on-surface-variant">FROM ₹499 • COD READY</span>
+    </div>
+
+    <main class="flex flex-col gap-section">
+
+      <!-- Architectural Minimalist Hero with Sacred Geometry Frame -->
+      <section class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-md">
+        <div class="rounded-md overflow-hidden border border-dark-outline-variant bg-dark-surface-container-lowest flex flex-col">
+          <div class="relative">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuC6wczoN_OVOOAvw7DKdQWz7qfkR0zBzi5tm1KPtqwimv_o1cQMsjyMvzNaq6W0oqvxd_yt0x80ZZL0f0SL5TUQMMbhXS9s6-ef_p25T8ElxITF3HTYLFvoCteMa08Vta0OySGe_0VeZzIj3cTlCYbpfMOFq-7C30nTwEdcZZCI08R3gDT5NHx2bNgiMOvnshnaJZLWiS2OjRKU5AsCRFvupCiEAs7AUba4AxJrL58QWdt8jj7cTM4ujgZAsyiGdQ" alt="Sanatan Sutra sacred geometry minimalist deity apparel" loading="eager" decoding="sync" class="w-full h-80 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="19f9b25c2153b97d===../../images/deity_radha_krishna_wear.jpg">
+            <div class="bg-dark-surface-container-low border-t border-dark-outline-variant px-gutter-lg py-gutter-sm flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">YANTRA EDIT • FROM ₹499</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">MEN • WOMEN • KIDS</span>
+            </div>
+          </div>
+
+          <div class="p-gutter-lg flex flex-col gap-gutter-md bg-dark-surface-container-low">
+            <div class="flex items-start justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <h1 class="font-headline text-display-lg-mobile text-dark-on-surface text-balance leading-tight" data-design-text-token="display-lg-mobile">
+                  DIVINE FORM. PURE LINE.
+                </h1>
+                <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Modern minimalism meets sacred yantras—high-definition Hindu deity artwork tailored for every gender and generation.
+                </p>
+              </div>
+              <!-- Sacred Geometry Inline Motif -->
+              <svg viewBox="0 0 64 64" class="w-12 h-12 shrink-0 text-dark-primary" aria-hidden="true">
+                <circle cx="32" cy="32" r="28" fill="none" stroke="currentColor" stroke-width="1" stroke-opacity="0.45"></circle>
+                <polygon points="32,8 53,44 11,44" fill="none" stroke="currentColor" stroke-width="1.2"></polygon>
+                <polygon points="32,56 53,20 11,20" fill="none" stroke="currentColor" stroke-width="1.2"></polygon>
+                <circle cx="32" cy="32" r="4" fill="none" stroke="currentColor" stroke-width="1.2"></circle>
+              </svg>
+            </div>
+
+            <div class="flex items-center gap-gutter-md">
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="document.getElementById(&#39;collection-section&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="flex-1 inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">grid_view</span>
+                <span data-design-text-token="label-lg">Explore Lines</span>
+              </button>
+
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="document.getElementById(&#39;geometry-section&#39;).scrollIntoView({behavior:&#39;smooth&#39;})" class="inline-flex items-center justify-center px-gutter-lg py-gutter-md rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-highest">
+                <span data-design-text-token="label-lg">Yantras</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sacred Geometry Architecture Strip -->
+      <section id="geometry-section" class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">SACRED GEOMETRY</h2>
+          <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">4 MOTIFS</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md">
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0 text-dark-primary" aria-hidden="true">
+              <circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <polygon points="20,6 32,27 8,27" fill="none" stroke="currentColor" stroke-width="1"></polygon>
+              <polygon points="20,34 32,13 8,13" fill="none" stroke="currentColor" stroke-width="1"></polygon>
+            </svg>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-dark-on-surface leading-snug">Sri Yantra</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">Devi &amp; Lakshmi</span>
+            </div>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0 text-dark-primary" aria-hidden="true">
+              <circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <circle cx="20" cy="20" r="9" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <line x1="20" y1="4" x2="20" y2="36" stroke="currentColor" stroke-width="1"></line>
+              <line x1="4" y1="20" x2="36" y2="20" stroke="currentColor" stroke-width="1"></line>
+            </svg>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-dark-on-surface leading-snug">Bindu Grid</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">Shiva &amp; Vishnu</span>
+            </div>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0 text-dark-primary" aria-hidden="true">
+              <polygon points="20,4 36,20 20,36 4,20" fill="none" stroke="currentColor" stroke-width="1"></polygon>
+              <rect x="11" y="11" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1"></rect>
+              <circle cx="20" cy="20" r="3" fill="none" stroke="currentColor" stroke-width="1"></circle>
+            </svg>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-dark-on-surface leading-snug">Surya Halo</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">Surya, Agni &amp; Ram</span>
+            </div>
+          </div>
+
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex items-center gap-gutter-md">
+            <svg viewBox="0 0 40 40" class="w-8 h-8 shrink-0 text-dark-primary" aria-hidden="true">
+              <circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <path d="M20 5 Q28 20 20 35 Q12 20 20 5 Z" fill="none" stroke="currentColor" stroke-width="1"></path>
+              <path d="M5 20 Q20 28 35 20 Q20 12 5 20 Z" fill="none" stroke="currentColor" stroke-width="1"></path>
+            </svg>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-dark-on-surface leading-snug">Padma Line</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">Krishna &amp; Ganesha</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Gender & Generational Architecture Filter -->
+      <section id="collection-section" class="flex flex-col gap-gutter-md">
+        <div class="px-page-margin flex items-baseline justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-dark-on-surface" data-design-text-token="headline-lg-mobile">MINIMALIST LINES</h2>
+          <span id="visible-count-label" class="font-label text-label-sm text-dark-primary tabular-nums" data-design-text-token="label-sm">10 PIECES</span>
+        </div>
+
+        <!-- Primary Gender Tabs (Men, Women, Kids — No Unisex) -->
+        <div class="px-page-margin">
+          <div role="tablist" aria-label="Gender filter" class="grid grid-cols-4 p-gutter-xs rounded-full bg-dark-surface-container-high border border-dark-outline-variant">
+            <button type="button" role="tab" aria-selected="true" onclick="setGenderFilter(&#39;all&#39;, this)" class="gender-tab py-gutter-sm px-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm transition-colors duration-state-change ease-state-change">ALL</button>
+            <button type="button" role="tab" aria-selected="false" onclick="setGenderFilter(&#39;men&#39;, this)" class="gender-tab py-gutter-sm px-gutter-xs rounded-full text-dark-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:text-dark-on-surface">MEN</button>
+            <button type="button" role="tab" aria-selected="false" onclick="setGenderFilter(&#39;women&#39;, this)" class="gender-tab py-gutter-sm px-gutter-xs rounded-full text-dark-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:text-dark-on-surface">WOMEN</button>
+            <button type="button" role="tab" aria-selected="false" onclick="setGenderFilter(&#39;kids&#39;, this)" class="gender-tab py-gutter-sm px-gutter-xs rounded-full text-dark-on-surface-variant font-label text-label-sm transition-colors duration-state-change ease-state-change hover:text-dark-on-surface">KIDS</button>
+          </div>
+        </div>
+
+        <!-- Age & Generation Filter Chips -->
+        <div class="px-page-margin flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-xs">
+          <button type="button" onclick="setAgeFilter(&#39;all&#39;, this)" class="age-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-highest border border-dark-primary text-dark-primary font-label text-label-sm">All Ages</button>
+          <button type="button" onclick="setAgeFilter(&#39;infant&#39;, this)" class="age-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Infant</button>
+          <button type="button" onclick="setAgeFilter(&#39;toddler&#39;, this)" class="age-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Toddler</button>
+          <button type="button" onclick="setAgeFilter(&#39;kids&#39;, this)" class="age-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Kids</button>
+          <button type="button" onclick="setAgeFilter(&#39;genz&#39;, this)" class="age-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Gen Z / Teens</button>
+          <button type="button" onclick="setAgeFilter(&#39;professionals&#39;, this)" class="age-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Young Professionals</button>
+          <button type="button" onclick="setAgeFilter(&#39;classic&#39;, this)" class="age-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Classic Adults</button>
+          <button type="button" onclick="setAgeFilter(&#39;seniors&#39;, this)" class="age-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Seniors</button>
+        </div>
+
+        <!-- Deity Collection Filter Chips -->
+        <div class="px-page-margin flex items-center gap-gutter-sm overflow-x-auto no-scrollbar pb-gutter-xs">
+          <button type="button" onclick="setDeityFilter(&#39;all&#39;, this)" class="deity-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">All Deities</button>
+          <button type="button" onclick="setDeityFilter(&#39;shiva&#39;, this)" class="deity-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Shiva &amp; Mahadeva</button>
+          <button type="button" onclick="setDeityFilter(&#39;krishna&#39;, this)" class="deity-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Krishna &amp; Radha</button>
+          <button type="button" onclick="setDeityFilter(&#39;devi&#39;, this)" class="deity-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Devi Shakti</button>
+          <button type="button" onclick="setDeityFilter(&#39;ganesha&#39;, this)" class="deity-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Ganesha</button>
+          <button type="button" onclick="setDeityFilter(&#39;vishnu&#39;, this)" class="deity-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Vishnu &amp; Rama</button>
+          <button type="button" onclick="setDeityFilter(&#39;elements&#39;, this)" class="deity-chip shrink-0 px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface-variant font-label text-label-sm">Surya, Agni &amp; Vayu</button>
+        </div>
+
+        <!-- Minimalist High-Definition Deity Apparel Grid -->
+        <div id="product-grid" class="px-page-margin grid grid-cols-2 gap-gutter-md">
+
+          <!-- 1. Mahadev -->
+          <article data-gender="men" data-age="genz professionals" data-deity="shiva" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2eVUt6N8voxnUi2cAV9u-walcizlgdBEXN6UR_hsjRkTMbuKHtC1DFT2PeDVG_7eFmVic8CJz98kTZ8RUdvKWIyYVGrF9uEG9BiQh7LzMcANZwQ4dAeZflUM4U6zAilu-IB07pUv1RlXFyw_hZZ-_A7G8FsdZjt85xXzcvwB-34Z9aL3K1YChW5fX67Xbrm3ST7ZbkN7YuWM297K_5mPgxetzr4UpgbFphIaiUNWiQXgBKWazHl_jWlREkQ" alt="Mahadeva Trishula Minimalist Tee and Hoodie" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="3a397ef866bc11ea===../../images/deity_mahadev_wear.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">SHIVA</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">MEN</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Mahadeva Bindu Tee</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Trishula • Incl. GST</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹499</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹799</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Mahadeva Bindu Tee&#39;, 499)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Radha Krishna -->
+          <article data-gender="women" data-age="genz professionals classic" data-deity="krishna" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCuC6wczoN_OVOOAvw7DKdQWz7qfkR0zBzi5tm1KPtqwimv_o1cQMsjyMvzNaq6W0oqvxd_yt0x80ZZL0f0SL5TUQMMbhXS9s6-ef_p25T8ElxITF3HTYLFvoCteMa08Vta0OySGe_0VeZzIj3cTlCYbpfMOFq-7C30nTwEdcZZCI08R3gDT5NHx2bNgiMOvnshnaJZLWiS2OjRKU5AsCRFvupCiEAs7AUba4AxJrL58QWdt8jj7cTM4ujgZAsyiGdQ" alt="Radha Krishna Padma Line Tunic" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="19f9b25c2153b97d===../../images/deity_radha_krishna_wear.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">RADHA KRISHNA</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">WOMEN</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Bansuri Padma Tunic</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Lotus • COD Ready</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹999</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹1,499</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Bansuri Padma Tunic&#39;, 999)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Durga & Maa Kali -->
+          <article data-gender="women" data-age="genz professionals" data-deity="devi" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAeWHbkl9zrl5dM5yuFasAYBX_C8Sog-6rAnYUeuXZTkDGcR9cAfHLhxOnnt69QqUroUsofKnOHVF_RHgXZfnv14pdTvGTLP-AmlDBNie-uPl9uQFMyyH3dIeCuDfkWCLiC1LIMxXM3iBk9-Adev-B6R-ZvP0zXGBpOzHU0_IFyfmxfr1xH1NkLd5wv85YUclf7teca54euG6zAT9sNgVzVcz57F6SKsCNp__D69RkXL4bDNlWHxyr6ogAGw_MzNA" alt="Durga and Maa Kali Sri Yantra Jacket" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="9412d424c8881344===../../images/deity_durga_kali_wear.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">DURGA &amp; KALI</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">WOMEN</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Shakti Yantra Jacket</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Sri Yantra • Free COD</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹1,499</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹2,199</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Shakti Yantra Jacket&#39;, 1499)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Parvati, Lakshmi & Saraswati -->
+          <article data-gender="women" data-age="classic seniors" data-deity="devi" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCG9KNlNiAfa6MZjxxWRlGCL8yEQGAXg4FdTdFxYIDbgezNYyBkcUV4VWpvULD7vmT7pPsEYujcYhafTMzQb7adqx2TlFID8Nhat7pUCZ0KFLWpGleULtXZLmMdVPfyOSAaTmmV39w5ysQofgSSG40d4ONU_OLARNRDzk_bWujuTCTUl_pq6j29iHKHyefLpTxDEe8AB50dp_UsZJFYX3Bp1gYyRWXMFPM7DpoP6REcfvoOmw6JNF0e_Q6ht-dD" alt="Devi Parvati Lakshmi Saraswati Minimalist Kurti" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="062f70be9a3f6379===../../images/deity_devi_grace_wear.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">DEVI TRINITY</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">WOMEN</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Padma Grace Kurti</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Lotus • Incl. GST</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹1,199</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹1,799</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Padma Grace Kurti&#39;, 1199)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Ganesha Kids -->
+          <article data-gender="kids" data-age="infant toddler kids" data-deity="ganesha" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZXs_zOdpGMQ4hJJVkZLk2UJXMGJsObYViwIWU5NpPjr1aaPGNG4JGOnF1ou5k63jx_xqa87Ixa9sz9b9yCPZtKdZU4qKslo0WyewTT8QHoqlHcfgsdJ8VpFiXKFI4yped810tlmsb8CZ1igOb_7m-7xj0G-dU0-UWW40Afyps-kXv5dGggGqP_RBFlHzuMR_g_57A_PGsXaissO4CCrxkzciitQFp2pGJz64OM4u05y9eiSgfIay_PEB-Gw" alt="Ganesha Minimalist Kids Kurta" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="776b4c0a812db2fa===../../images/kids_festive_kurta.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">GANESHA</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">KIDS</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Bal Ganesha Kurta</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Mandala • Incl. GST</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹549</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹899</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Bal Ganesha Kurta&#39;, 549)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Krishna Street Kids -->
+          <article data-gender="kids" data-age="toddler kids genz" data-deity="krishna" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAdmVb_RjZjO5JQz0Osl50LSngQKWA9q2IzlDl0QDDtwH8yCpotKq6ULr7syYP1y0mo2BBFG8wgwJuD4KoMAXiGbGZhtxk2oJVe0nJGOQbIzQQbM6cfmJ3EepginZxqNj4y07HrBhNbLWjG43ZoicWAPnkciZBJGKXGjhhAlLo_TadrgAqgfOD4V-dcQwu25FCL4IuR-WAiPvjj4t_MB6jBFqhyyOXh1Zi6oTT9pQXJ3MrGku0tLphQTiMwng" alt="Krishna Geometric Kids Hoodie" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="46719473e10cb8ac===../../images/kids_street_hoodie.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">KRISHNA</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">KIDS</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Flute Line Hoodie</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Bindu • COD Ready</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹699</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹1,099</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Flute Line Hoodie&#39;, 699)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 7. Vishnu -->
+          <article data-gender="men" data-age="professionals classic seniors" data-deity="vishnu" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBWa-0BrOO3v2RouZgEQXBWRXMbs4hOc9gDIsDoTZkfJF4RbYJSyTP3AClWqlOQXlIZSkOfRiEGZUzpitZQ8eIhRQOjokkcmlDR22JgHjADph9NUfXV9LYSjhpYa_UiRnHKK-ZzXxBZ-LZe-MHyk0dcce-gjQ_O-j1TCa9IoojgCPOoHJiSolFr4Mx88MJihaEA_u4lBFIatpeiO_ycgE5xaPh_y_kORFk8lLO3hwZ8MRpaH4Ta4ioiYZBj" alt="Vishnu Sudarshana Chakra Minimalist Shirt" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="411f7e57a6d8f77a===../../images/deity_vishnu_wear.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">VISHNU</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">MEN</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Chakra Collar Shirt</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Halo • Free COD</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹999</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹1,499</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Chakra Collar Shirt&#39;, 999)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 8. Rama -->
+          <article data-gender="men" data-age="professionals classic seniors" data-deity="vishnu" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBY3C5tFg-pHyakc7qgbTfE1868FdMu06gaEpoXaAo3FDUeSInl9sZJJAfW3WfIFBmZCo05yI8bO1XGVSW0h8wOB97KLCRMFPo6PWj3b0ZCG81OveJ1sY7Hp4-3cDwRNCPXJmUV59APjkACGPVaif_n1jWNluz-Vg6a54k1seQfpTKTFRgmJeiGZyCP4eWX6IP6RKAFZonqwT8-imNJMz1l5HXIMGP03CDAQGlY6kwB7viD6Wu9SAIq" alt="Rama Kodanda Minimalist Kurta" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="4fcff7ad3ca9ab1c===../../images/deity_ram_wear.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">RAMA</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">MEN</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Kodanda Silk Kurta</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Arc Line • Incl. GST</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹1,299</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹1,999</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Kodanda Silk Kurta&#39;, 1299)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 9. Kartikeya / Murugan -->
+          <article data-gender="men" data-age="genz professionals" data-deity="shiva" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdkeEIHjLjhWnsga2sAzQQFu37V-Ba_GCVtSw4fDvPJEWeQmbdbQS5zUEGyARLswfVxXJ7Wmv-U_ryfGOyqOpGI9U_3c1rmTOiZd8jPrBhAAoV9SkANhnhoLTKPkmcKaDJYGa-pblkzD02AVq9OdnhzmLg0RGVjXNFswcm9eL1Oly65IEp2b8sbE46KTxp7Ox5exw3BBvXeCA6UJFv4gE56moyaQNh94535IGe7to7UJs2QrQTlhKk5vsc0g" alt="Murugan Vel Sacred Geometry Sweatshirt" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="171a6a663556eace===../../images/deity_murugan_wear.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">MURUGAN</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">MEN</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Vel Mandala Crew</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Shatkona • COD Ready</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹899</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹1,299</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Vel Mandala Crew&#39;, 899)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 10. Surya, Agni & Vayu -->
+          <article data-gender="women" data-age="genz professionals" data-deity="elements" class="line-card rounded-md bg-dark-surface-container border border-dark-outline-variant overflow-hidden flex flex-col">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPJFJ64FLPfEsbZJ-Tz_gyvV2XHsTW8NBh9fidqK-u1HL1TcwnLvJIS2wnPEyvSWWf3q-PySWlegLxLSaIXcESZqiN_dVD5Chfrv898PPb1q4cbuknNfDKFtlJQqDbhIVIQkBJl1aetQ_GeeJSaJd2bFyAbQNsSC1KSJc9VMHYl_XmhnYyXghJn_SEQzSeefFsSg1JDjEYUtVtsBHY-S_uVSxylZ5mGLgmhSZLCj4e9X_8thpr2YTqNA3qITQw" alt="Agni Vayu Surya Minimalist Bomber" loading="eager" decoding="sync" class="w-full h-48 object-cover object-top bg-dark-surface-container-lowest" data-stitch-original-src="bd817eddeddaec8f===../../images/deity_agni_vayu_wear.jpg">
+            <div class="p-gutter-md flex flex-col gap-gutter-xs flex-1">
+              <div class="flex items-center justify-between gap-gutter-xs">
+                <span class="font-label text-label-sm text-dark-primary">AGNI &amp; VAYU</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">WOMEN</span>
+              </div>
+              <h3 class="font-headline text-title-md text-dark-on-surface text-balance leading-snug" data-design-text-token="title-md">Surya Halo Bomber</h3>
+              <p class="font-label text-label-sm text-dark-on-surface-variant">Vedic Flame • Free COD</p>
+              <div class="mt-auto pt-gutter-sm flex items-center justify-between gap-gutter-xs">
+                <div class="flex items-baseline gap-gutter-xs">
+                  <span class="font-headline text-title-md text-dark-primary tabular-nums">₹1,399</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant line-through tabular-nums">₹1,999</span>
+                </div>
+                <button type="button" onclick="addToBag(&#39;Surya Halo Bomber&#39;, 1399)" class="shrink-0 whitespace-nowrap px-gutter-sm py-gutter-xs rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add</button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Value Bundles Strip -->
+        <div class="px-page-margin pt-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h3 class="font-headline text-title-lg text-dark-on-surface">VALUE BUNDLES</h3>
+            <span class="font-label text-label-sm text-dark-primary">SAVE UP TO 30%</span>
+          </div>
+          <div class="rounded-md bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-secondary">2 SACRED TEES • SAVE ₹299</span>
+              <span class="font-headline text-title-md text-dark-on-surface">Yantra Duo Pack</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant tabular-nums">₹899 <span class="line-through">₹1,198</span> • Incl. GST</span>
+            </div>
+            <button type="button" onclick="addToBag(&#39;Yantra Duo Pack&#39;, 899)" class="shrink-0 px-gutter-md py-gutter-sm rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm">+ Add Pack</button>
+          </div>
+        </div>
+
+        <!-- Security Badges & Trust Signals -->
+        <div class="px-page-margin pt-gutter-sm">
+          <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md grid grid-cols-2 gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">lock</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-dark-on-surface">256-Bit SSL</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Secure Checkout</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">verified_user</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-dark-on-surface">UPI &amp; RuPay</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Razorpay Verified</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">local_shipping</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-dark-on-surface">Free COD ₹999+</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Pan-India Delivery</span>
+              </div>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-dark-primary text-title-md" aria-hidden="true">replay</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-dark-on-surface">7-Day Exchange</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant">Easy Returns</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Complete 20-Deity Sacred Pantheon Index -->
+      <section id="pantheon-section" class="px-page-margin flex flex-col gap-gutter-md">
+        <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">COMPLETE LINEAGE</span>
+              <h2 class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">20 SACRED FORMS</h2>
+            </div>
+            <svg viewBox="0 0 40 40" class="w-9 h-9 shrink-0 text-dark-primary" aria-hidden="true">
+              <circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <circle cx="20" cy="20" r="8" fill="none" stroke="currentColor" stroke-width="1"></circle>
+              <circle cx="20" cy="20" r="2" fill="currentColor"></circle>
+            </svg>
+          </div>
+
+          <p class="font-body text-body-md text-dark-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Shiva, Mahadeva, Vishnu, Devi Shakti, Durga, Parvati, Maa Kali, Ganesha, Surya, Brahma, Lakshmi, Saraswati, Rama, Krishna, Hanuman, Kartikeya (Murugan), Radha, Indra, Agni, and Vayu—rendered in minimal fine-line geometry across everyday, workwear, ethnic, and festive silhouettes.
+          </p>
+
+          <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-xs border-t border-dark-outline-variant">
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-dark-on-surface">Men</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">7 Age Tiers</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-dark-on-surface">Women</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">7 Age Tiers</span>
+            </div>
+            <div class="flex flex-col">
+              <span class="font-headline text-title-md text-dark-on-surface">Kids</span>
+              <span class="font-label text-label-sm text-dark-on-surface-variant">Infant–Teens</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Sticky Bottom Bag Bar -->
+    <footer id="bag-footer" class="fixed bottom-0 left-0 right-0 z-30 max-w-md mx-auto bg-dark-surface-container-high border-t border-dark-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex flex-col">
+        <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">YOUR BAG</span>
+        <span id="bag-summary-text" class="font-headline text-title-md text-dark-on-surface tabular-nums" data-design-text-token="title-md">0 items • ₹0</span>
+      </div>
+
+      <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="checkoutBag()" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-primary-container hover:text-dark-on-primary-container">
+        <span data-design-text-token="label-lg">Checkout</span>
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    let currentGender = 'all';
+    let currentAge = 'all';
+    let currentDeity = 'all';
+    let bagItems = [];
+
+    function applyFilters() {
+      const cards = document.querySelectorAll('.line-card');
+      let visible = 0;
+      cards.forEach(card => {
+        const g = card.dataset.gender || '';
+        const a = card.dataset.age || '';
+        const d = card.dataset.deity || '';
+        const matchG = currentGender === 'all' || g === currentGender;
+        const matchA = currentAge === 'all' || a.includes(currentAge);
+        const matchD = currentDeity === 'all' || d === currentDeity;
+        if (matchG && matchA && matchD) {
+          card.hidden = false;
+          visible++;
+        } else {
+          card.hidden = true;
+        }
+      });
+      document.getElementById('visible-count-label').textContent = `${visible} ${visible === 1 ? 'PIECE' : 'PIECES'}`;
+    }
+
+    function setGenderFilter(gender, el) {
+      currentGender = gender;
+      document.querySelectorAll('.gender-tab').forEach(btn => {
+        btn.setAttribute('aria-selected', 'false');
+        btn.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+        btn.classList.add('text-dark-on-surface-variant');
+      });
+      el.setAttribute('aria-selected', 'true');
+      el.classList.add('bg-dark-primary', 'text-dark-on-primary');
+      el.classList.remove('text-dark-on-surface-variant');
+      applyFilters();
+    }
+
+    function setAgeFilter(age, el) {
+      currentAge = age;
+      document.querySelectorAll('.age-chip').forEach(btn => {
+        btn.classList.remove('bg-dark-surface-container-highest', 'border-dark-primary', 'text-dark-primary');
+        btn.classList.add('bg-dark-surface-container', 'border-dark-outline-variant', 'text-dark-on-surface-variant');
+      });
+      el.classList.add('bg-dark-surface-container-highest', 'border-dark-primary', 'text-dark-primary');
+      el.classList.remove('bg-dark-surface-container', 'border-dark-outline-variant', 'text-dark-on-surface-variant');
+      applyFilters();
+    }
+
+    function setDeityFilter(deity, el) {
+      currentDeity = deity;
+      document.querySelectorAll('.deity-chip').forEach(btn => {
+        btn.classList.remove('bg-dark-primary', 'text-dark-on-primary');
+        btn.classList.add('bg-dark-surface-container', 'border', 'border-dark-outline-variant', 'text-dark-on-surface-variant');
+      });
+      el.classList.add('bg-dark-primary', 'text-dark-on-primary');
+      el.classList.remove('bg-dark-surface-container', 'border', 'border-dark-outline-variant', 'text-dark-on-surface-variant');
+      applyFilters();
+    }
+
+    function addToBag(name, price) {
+      bagItems.push({ name, price });
+      const total = bagItems.reduce((sum, item) => sum + item.price, 0);
+      const count = bagItems.length;
+      const badge = document.getElementById('bag-count-badge');
+      badge.textContent = count;
+      badge.classList.remove('hidden');
+      document.getElementById('bag-summary-text').textContent = `${count} ${count === 1 ? 'item' : 'items'} • ₹${total.toLocaleString('en-IN')}`;
+    }
+
+    function checkoutBag() {
+      const summary = document.getElementById('bag-summary-text');
+      if (bagItems.length === 0) {
+        summary.textContent = 'Select a piece to begin';
+        setTimeout(() => {
+          summary.textContent = '0 items • ₹0';
+        }, 1800);
+        return;
+      }
+      const total = bagItems.reduce((sum, item) => sum + item.price, 0);
+      summary.textContent = `Ready • ₹${total.toLocaleString('en-IN')}`;
+    }
+  </script>
+
+
+</body></html>
